@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <string name="app_name">MemoryOS</string>
+    <string name="recording_notification_text">Capturing speech and turning it into memories.</string>
+    <string name="recording_notification_title">MemoryOS is listening</string>
+    <style name="Theme.MemoryOS" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor" ns1:targetApi="l">?android:colorTransparent</item>
+    </style>
+</resources>

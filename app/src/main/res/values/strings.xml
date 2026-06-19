@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MemoryOS</string>
+    <string name="recording_notification_title">MemoryOS is listening</string>
+    <string name="recording_notification_text">Capturing speech and turning it into memories.</string>
+</resources>
